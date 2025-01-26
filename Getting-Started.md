@@ -3,7 +3,7 @@ The main way to install CliRunner is via [nuget](https://www.nuget.org/packages/
 
 ### Versions
 
-### Syable Versions
+### Stable Versions
 Where possible you should always use a stable version of CliRunner and update to the latest minor CliRunner update within the Major.Minor.Build scheme.
 
 ### Pre-release Versions
