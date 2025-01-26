@@ -1,5 +1,5 @@
 ## Installing CliRunner
-The main way to install CliRunner is via [nuget](https://www.nuget.org/packages/CliRunner/).
+The main way to install CliRunner is using [nuget](https://www.nuget.org/packages/CliRunner/) directly or through your IDE or Code Editor of choice.
 
 ### Versions
 
